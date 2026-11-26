@@ -9,3 +9,7 @@ An image upscaling application built around **Lanczos resampling** to enlarge lo
 
 ## Relevance to Multimodal AI Evaluation
 Evaluating generative image models requires spotting subtle visual flaws (blur, texture degradation, upscaling artifacts, and edge distortion). Developing this utility provided hands-on benchmarking experience comparing algorithmic interpolation against AI-generated visual outputs.
+
+## Development & Tech Stack
+- **Stack:** TypeScript, HTML5, CSS3, Vite
+- **Workflow:** Built through iterative prompt engineering, specifying front-end architecture, resampling mechanics, and visual behavior while reviewing and validating outputs.
