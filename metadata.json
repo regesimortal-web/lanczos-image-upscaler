@@ -1,0 +1,6 @@
+{
+  "name": "Upscaler de Imagens Lanczos",
+  "description": "Ferramenta profissional para upscaling de imagens com algoritmo Lanczos, redução de ruído, nitidez e exportação em JPG de alta qualidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
